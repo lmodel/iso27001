@@ -11,8 +11,10 @@ sources:
     title: the header comment, the on key and the jobs
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T10:36:09Z"
+  at: "2026-12-28T14:37:43Z"
 status: draft
+about:
+  - https://w3id.org/lmodel/iso27001/knowledge/datasets/iso27001-linkml-schema
 ---
 
 # Build and test (main.yaml)

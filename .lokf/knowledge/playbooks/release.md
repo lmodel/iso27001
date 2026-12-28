@@ -20,8 +20,11 @@ sources:
     title: the check, notes and promote commands
 generated:
   by: process:ktl-librarian
-  at: "2026-10-31T00:21:57Z"
+  at: "2026-12-28T14:37:43Z"
 status: draft
+about:
+  - https://w3id.org/lmodel/iso27001/knowledge/workflows/semantic-release
+  - https://w3id.org/lmodel/iso27001/knowledge/workflows/knowledge-release
 ---
 
 # Cut a release

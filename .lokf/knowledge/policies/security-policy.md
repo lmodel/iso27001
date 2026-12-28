@@ -16,6 +16,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-10-31T01:17:30Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-28T14:37:43Z"
 ---
 
 # Security policy

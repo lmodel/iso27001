@@ -1,5 +1,20 @@
 # Change Log
 
+## 2026-12-28
+
+* **Added**: Scorecard (scorecard.yml), from `.github/workflows/scorecard.yml`; a gap the coverage sweep's folder-level source row for `.github/workflows/` had masked.
+* **Added**: CodeQL (codeql.yml), from `.github/workflows/codeql.yml`; the same gap as Scorecard's.
+* **Changed**: the source map now counts eleven files in `.github/workflows/`; `scorecard.yml` and `codeql.yml` had no concept and no row of their own.
+* **Changed**: the `pack` job now also builds an evidence table of each concept's trust events; `knowledge-release.yaml` gained that step since this concept was last checked.
+* **Changed**: the trigger paths now also name `SPEC.md`, any `exhibit.json` and `ktl-website/**`, added to `knowledge-website.yaml` since this concept was last checked.
+* **Changed**: the schedule is 06:17 UTC, not 06:00, and the `validate` job now also checks run records against `.lokf/schema/run-record.yaml`; both changed in `knowledge-registrar.yaml` since this concept was last checked.
+* **Changed**: added the typed relation `about` to the iso27001 LinkML schema dataset; the `lokf-adapt-check` job this concept already describes is checking that dataset's adapt copy.
+* **Changed**: added the typed relation `about` to Semantic release and Knowledge Release, the two workflows this playbook's own body already names and links to.
+* **Changed**: added the typed relation `dependsOn` to Knowledge website, the workflow this concept's own body already says builds and publishes the site.
+* **Changed**: added the typed relation `references` to Update the upstream pins, the playbook this concept's own body already links to for what a finding asks for.
+* **Rewrite**: `knowledge-sync.yaml` now runs daily rather than weekly, added a fourth job (`lock`) and holds workflow changes for a person to apply rather than gating them through a review Environment; the old body named none of this.
+* **Rewrite**: `knowledge-librarian.yaml` now fires daily, gated to one weekday a repository picks, runs six jobs rather than three, installs the skill with the sidecar's `ktl` command rather than a pinned checkout, and adds a run-record system under `.lokf/runs/`; the old body named none of this.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.
