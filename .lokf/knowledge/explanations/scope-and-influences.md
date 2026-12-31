@@ -21,6 +21,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-10-31T00:40:04Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-28T14:37:43Z"
 ---
 
 # Scope, influences and what is left out

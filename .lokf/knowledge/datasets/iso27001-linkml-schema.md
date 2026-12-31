@@ -24,6 +24,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-11-06T21:21:21Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-28T14:37:43Z"
 ---
 
 # iso27001 LinkML schema

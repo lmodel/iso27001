@@ -25,8 +25,10 @@ sources:
     title: what each page is built from
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T03:06:34Z"
+  at: "2026-12-28T14:37:43Z"
 status: draft
+dependsOn:
+  - https://w3id.org/lmodel/iso27001/knowledge/workflows/knowledge-website
 ---
 
 # Documentation site
